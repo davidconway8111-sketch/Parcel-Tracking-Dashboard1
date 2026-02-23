@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parcel Tracking Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Parcel Tracking Dashboard</h1>
+        <p>Track shipments easily with visual status updates</p>
+    </header>
+
+    <main class="main">
+
+        <!-- Tracking Entry -->
+        <section class="tracker-input">
+            <label for="trackNumber">Enter Tracking Number</label>
+            <input type="text" id="trackNumber" placeholder="e.g. MY123456789">
+            <button id="trackBtn">Track Package</button>
+        </section>
+
+        <!-- Result Display -->
+        <section class="tracking-result hidden" id="trackingResult">
+
+            <!-- Tab Controls -->
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="statusTab">Status</button>
+                <button class="tab-btn" data-tab="updatesTab">Updates</button>
+                <button class="tab-btn" data-tab="carrierTab">Carrier</button>
+            </div>
+
+            <!-- STATUS TIMELINE -->
+            <div class="tab-content active" id="statusTab">
+                <div class="timeline">
+                    <div class="step completed">Order Received</div>
+                    <div class="step">In Transit</div>
+                    <div class="step">Out for Delivery</div>
+                    <div class="step">Delivered</div>
+                </div>
+            </div>
+
+            <!-- UPDATES -->
+            <div class="tab-content" id="updatesTab">
+                <div class="update-card">
+                    <span class="time">09:15 AM</span>
+                    <p>Package received at sorting facility.</p>
+                </div>
+                <div class="update-card">
+                    <span class="time">02:40 PM</span>
+                    <p>Departed transit hub.</p>
+                </div>
+            </div>
+
+            <!-- CARRIER DETAILS -->
+            <div class="tab-content" id="carrierTab">
+                <p><strong>Service:</strong> Pos Malaysia</p>
+                <p><strong>Expected Delivery:</strong> Tomorrow afternoon</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="https://trackingstatus.my/" target="_blank">Back to TrackingStatus.my</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

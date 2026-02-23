@@ -1,0 +1,140 @@
+/* BASIC SETUP */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+    color: #333;
+}
+
+/* HEADER */
+.header {
+    background: #007bff;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* TRACKER INPUT */
+.tracker-input {
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.tracker-input input {
+    padding: 0.6rem;
+    width: 60%;
+    max-width: 400px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+}
+
+.tracker-input button {
+    padding: 0.6rem 1.2rem;
+    background: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.tracker-input button:hover {
+    background: #218838;
+}
+
+/* TABS */
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 1rem;
+}
+
+.tab-btn {
+    padding: 0.6rem 1.2rem;
+    background: #e0e0e0;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.tab-btn.active {
+    background: #007bff;
+    color: white;
+}
+
+/* TAB CONTENT */
+.tab-content {
+    display: none;
+    padding: 1rem;
+    animation: fade 0.3s ease;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* STATUS TIMELINE */
+.timeline {
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem 0;
+}
+
+.step {
+    flex: 1;
+    padding: 1rem;
+    text-align: center;
+    background: #ddd;
+    opacity: 0.6;
+    border-radius: 4px;
+    margin: 0 6px;
+    transition: background 0.3s, opacity 0.3s;
+}
+
+.step.completed {
+    background: #28a745;
+    color: white;
+    opacity: 1;
+}
+
+/* UPDATE CARDS */
+.update-card {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 4px;
+    margin-bottom: 0.8rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    background: #eee;
+    padding: 1rem;
+    margin-top: 1rem;
+}
+
+.footer a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* HIDE ELEMENT BY DEFAULT */
+.hidden {
+    display: none;
+}
